@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Abel Chess</string>
+    <string name="play_vs_ai">Play vs AI</string>
+    <string name="play_vs_player">Play vs Player</string>
+    <string name="load_game">Load Game</string>
+    <string name="new_game">New Game</string>
+    <string name="settings">Settings</string>
+    <string name="about">About</string>
+</resources>

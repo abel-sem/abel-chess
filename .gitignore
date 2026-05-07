@@ -5,23 +5,21 @@ build/
 # Local configuration file (sdk path, etc)
 local.properties
 
-# Log/OS Files
+# Log/OS files
 *.log
+.DS_Store
 
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
-
-# IntelliJ
-*.iml
+# Android Studio
 .idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
+.classpath
+.project
+.settings/
+*.iml
+*.iws
+*.ipr
+
+# External native build
+libPREFIX.so
 
 # Keystore files
 *.jks
@@ -30,5 +28,7 @@ render.experimental.xml
 # Google Services (e.g. APIs or Firebase)
 google-services.json
 
-# Android Profiling
-*.hprof
+# Freeline
+freeline.py
+freeline/
+freeline_files/
